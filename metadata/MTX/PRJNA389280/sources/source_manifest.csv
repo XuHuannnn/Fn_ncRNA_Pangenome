@@ -1,0 +1,7 @@
+project,file,source_url,source_format,bytes,sha256,provided_filename
+IBDMDB,BioProject_to_HMP2.csv,,Curated BioProject to IBDMDB identifier crosswalk,983447,0bcbec2ee72e87477e301e2d6cb2bcec6ffaa176bdd5050db788ed5e16604465,
+IBDMDB,dysbiosis_scores.tsv,,IBDMDB published dysbiosis scores TSV,44845,eb4d55c9bdfece1cd53178fb961cd417063802225dd712af4666abb462372bc7,
+IBDMDB,hmp2_metadata_2018-08-20.csv,https://g-227ca.190ebd.75bc.data.globus.org/ibdmdb/metadata/hmp2_metadata_2018-08-20.csv,IBDMDB original cohort metadata CSV,9074342,656b7bd97660ddb875548805e30bede31f2d1208293f7170d2d5755e33862ec9,
+IBDMDB,iHMP_MGX_MTX_pairs.csv,,Curated IBDMDB MGX and MTX collection pairs,137996,1381f9cbbd7c6e2b33220e2e125d7caf3abc2211c4a5c3855cf3ae1e3d521665,
+PRJNA389280,parper.pdf,https://pmc-oa-opendata.s3.amazonaws.com/PMC6131705.1/PMC6131705.1.pdf,PMC article PDF,1131355,457b22f735963ac38cfbe8c35226a144e8ae8463b8d46434791ff18f34a24f3b,
+PRJNA389280,SraRunTable.csv,https://trace.ncbi.nlm.nih.gov/Traces/study/?acc=PRJNA389280,User-supplied unmodified NCBI Run Selector SraRunTable CSV,183756,5632675056094a80e0512b0b16056418616e307a07359a0b33b93ea81936e0bd,SraRunTable (3).csv

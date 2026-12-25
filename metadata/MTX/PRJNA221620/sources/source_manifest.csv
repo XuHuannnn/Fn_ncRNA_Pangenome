@@ -1,0 +1,4 @@
+project,file,source_url,source_format,bytes,sha256,provided_filename
+PRJNA221620,paper_table_1_clinical.csv,https://pmc-oa-opendata.s3.amazonaws.com/PMC3977359.1/PMC3977359.1.pdf,Table 1 transcribed from Jorth et al. (2014),461,41c452afdbbab67e3459554ec1ccf42f4b1c81167df1ef5396e2b3b47dd6d618,
+PRJNA221620,parper.pdf,https://pmc-oa-opendata.s3.amazonaws.com/PMC3977359.1/PMC3977359.1.pdf,PMC article PDF,2203413,3873fb7a9f8120dacda1190656ca366856e8ade23ec94ccd7173a30d577600e0,
+PRJNA221620,SraRunTable.csv,https://trace.ncbi.nlm.nih.gov/Traces/study/?acc=PRJNA221620,User-supplied unmodified NCBI Run Selector SraRunTable CSV,4648,bef19358b583cca7c3065bb16ae51f1419a4a55574d820442fd7a2c0c10bcec0,SraRunTable (1).csv

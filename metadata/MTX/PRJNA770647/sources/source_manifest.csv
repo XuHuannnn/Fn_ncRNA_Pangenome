@@ -1,0 +1,4 @@
+project,file,source_url,source_format,bytes,sha256,provided_filename
+PRJNA770647,40168_2025_2108_MOESM5_ESM.xlsx,,Original Table S1 from Duran-Pinedo et al. (2025),267473,f2156443f92b582ae96ed04a97e66fc234e751510cd104a174740ddadc8925c2,
+PRJNA770647,parper.pdf,https://pmc-oa-opendata.s3.amazonaws.com/PMC12077055.1/PMC12077055.1.pdf,PMC article PDF,10943550,40b50f4ace6b99bf4de40ac52056570f190aa287ffaac1f1e9b238cfa997badb,
+PRJNA770647,SraRunTable.csv,https://trace.ncbi.nlm.nih.gov/Traces/study/?acc=PRJNA770647,User-supplied unmodified NCBI Run Selector SraRunTable CSV,178227,e52580301a7f5be9b1809234f49ec896c4b8f8f228b08dd4cedc48a06ad81d73,SraRunTable (2).csv
