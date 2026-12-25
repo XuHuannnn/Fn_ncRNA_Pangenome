@@ -1,0 +1,11 @@
+﻿patient,age_years,sex,full_mouth_probing_depth_mm,full_mouth_clinical_attachment_loss_mm,plaque_index,bleeding_percent,smoking,diseased_site_mean_probing_depth_mm,healthy_site_mean_probing_depth_mm
+1,36,M,5,6,2,90,Yes,5,2
+2,40,F,5,5,1,60,No,5,3
+3,33,F,6,6,2,70,Yes,6,2
+4,34,F,6.5,6.5,1,60,No,5,3
+5,36,M,6,7,2,80,Yes,5,3
+6,30,F,5,5,2,70,Yes,6,2
+7,34,M,5,6.5,1,70,No,5,2
+8,34,M,5.5,5.5,1,70,No,7,2
+9,36,F,5.5,5.5,2,80,No,5,2
+10,37,F,5,5,1,60,No,5,3
