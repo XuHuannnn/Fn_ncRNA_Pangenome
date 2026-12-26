@@ -1,0 +1,381 @@
+field	original_value	clean_value	records	action	note
+host	Homo sapiens	Human	108	Changed	Standardized to the common English host name. Scientific name and qualifiers retained in the original column.
+host	Bos taurus	Cattle	82	Changed	Standardized to the common English host name. Scientific name and qualifiers retained in the original column.
+host	Otaria flavescens	South American sea lion	10	Changed	Standardized to the common English host name. Scientific name and qualifiers retained in the original column.
+host	swine	Pig	7	Changed	Standardized to the common English host name. Scientific name and qualifiers retained in the original column.
+host	Sus scrofa domesticus	Pig	5	Changed	Standardized to the common English host name. Scientific name and qualifiers retained in the original column.
+host	chicken	Chicken	3	Changed	Standardized to the common English host name. Scientific name and qualifiers retained in the original column.
+host	Gallus gallus	Chicken	2	Changed	Standardized to the common English host name. Scientific name and qualifiers retained in the original column.
+host	Coragyps atratus	Black vulture	1	Changed	Standardized to the common English host name. Scientific name and qualifiers retained in the original column.
+host	Felis catus (domestic cat)	Cat	1	Changed	Standardized to the common English host name. Scientific name and qualifiers retained in the original column.
+host	Hydrochoerus hydrochaeris	Capybara	1	Changed	Standardized to the common English host name. Scientific name and qualifiers retained in the original column.
+host	Leptailurus serval	Serval	1	Changed	Standardized to the common English host name. Scientific name and qualifiers retained in the original column.
+host	Mesocricetus auratus	Golden hamster	1	Changed	Standardized to the common English host name. Scientific name and qualifiers retained in the original column.
+host	Mirounga leonina	Southern elephant seal	1	Changed	Standardized to the common English host name. Scientific name and qualifiers retained in the original column.
+host	Ovis aries	Sheep	1	Changed	Standardized to the common English host name. Scientific name and qualifiers retained in the original column.
+host	Sus scrofa vittatus	Wild boar	1	Changed	Grouped as wild boar. The sample source explicitly states wild boar, Subspecies retained in original column.
+host	Vicugna pacos	Alpaca	1	Changed	Standardized to the common English host name. Scientific name and qualifiers retained in the original column.
+host	bovine	Cattle	1	Changed	Standardized to the common English host name. Scientific name and qualifiers retained in the original column.
+host	cow	Cattle	1	Changed	Standardized to the common English host name. Scientific name and qualifiers retained in the original column.
+host	land crag	Land crab	1	Changed	by BioProject PRJNA1141481 of land crabs Spelling corrected.
+host	Human	Human	535	Kept	Original value retained.
+host	Cattle	Cattle	25	Kept	Original value retained.
+host	Unknown	Unknown	12	Kept	Reason for missing value retained.
+host	Pig	Pig	10	Kept	Original value retained.
+host	Dog	Dog	9	Kept	Original value retained.
+host	Chicken	Chicken	4	Kept	Original value retained.
+host	Deer	Deer	3	Kept	Original value retained.
+host	Not applicable	Not applicable	3	Kept	Reason for missing value retained.
+host	Bufotes pewzowi	Bufotes pewzowi	2	Kept	Original value retained.
+host	Cat	Cat	2	Kept	Original value retained.
+host	Bufotes pewzowi taxkorensis	Bufotes pewzowi taxkorensis	1	Kept	Original value retained.
+host	Duck	Duck	1	Kept	Original value retained.
+host	Monkey	Monkey	1	Kept	Original value retained.
+host	Mouse	Mouse	1	Kept	Original value retained.
+host	Northern sea lion	Northern sea lion	1	Kept	Original value retained.
+host	Rodent	Rodent	1	Kept	Original value retained.
+host	Sea lion	Sea lion	1	Kept	Original value retained.
+host	Wild boar	Wild boar	1	Kept	Original value retained.
+country	USA	United States	142	Changed	Country code expanded to common English name.
+country	Unknown	Unknown	145	Kept	Reason for missing value retained.
+country	China	China	106	Kept	Original value retained.
+country	South Korea	South Korea	67	Kept	Original value retained.
+country	North America and Europe	North America and Europe	63	Kept	cohort scope. Exclude from single-country counts.
+country	Ireland	Ireland	59	Kept	Original value retained.
+country	Canada	Canada	39	Kept	Original value retained.
+country	Japan	Japan	35	Kept	Original value retained.
+country	United Kingdom	United Kingdom	33	Kept	Original value retained.
+country	Switzerland	Switzerland	26	Kept	Original value retained.
+country	Denmark	Denmark	23	Kept	Original value retained.
+country	Australia	Australia	14	Kept	Original value retained.
+country	Taiwan	Taiwan	14	Kept	Original value retained.
+country	Spain	Spain	11	Kept	Original value retained.
+country	Chile	Chile	10	Kept	Original value retained.
+country	Germany	Germany	7	Kept	Original value retained.
+country	Kazakhstan	Kazakhstan	7	Kept	Original value retained.
+country	Papua New Guinea	Papua New Guinea	6	Kept	Original value retained.
+country	France	France	5	Kept	Original value retained.
+country	Not applicable	Not applicable	4	Kept	Reason for missing value retained.
+country	Austria	Austria	3	Kept	Original value retained.
+country	India	India	3	Kept	Original value retained.
+country	Bangladesh	Bangladesh	2	Kept	Original value retained.
+country	Brazil	Brazil	2	Kept	Original value retained.
+country	Ethiopia	Ethiopia	2	Kept	Original value retained.
+country	Gambia	Gambia	2	Kept	Original value retained.
+country	Italy	Italy	2	Kept	Original value retained.
+country	Antarctica	Antarctica	1	Kept	region name, multiple countries.
+country	Christmas Island	Christmas Island	1	Kept	Original value retained.
+country	Czech Republic	Czech Republic	1	Kept	Original value retained.
+country	Namibia	Namibia	1	Kept	Original value retained.
+country	Nepal	Nepal	1	Kept	Original value retained.
+country	Nigeria	Nigeria	1	Kept	Original value retained.
+country	Norway	Norway	1	Kept	Original value retained.
+country	Singapore	Singapore	1	Kept	Original value retained.
+country	Sweden	Sweden	1	Kept	Original value retained.
+country	Turkey	Turkey	1	Kept	Original value retained.
+isolation_source	feces	Feces	29	Changed	Synonyms or spelling standardized
+isolation_source	human gut metagenome	Gut metagenome	26	Changed	Duplicate host wording removed from source, Host retained in host_clean.
+isolation_source	human gut	Gut	17	Changed	Duplicate host wording removed from source, Host retained in host_clean.
+isolation_source	oral cavity	Oral cavity	16	Changed	Synonyms or spelling standardized
+isolation_source	Lateral border tongue	Lateral border of tongue	12	Changed	Synonyms or spelling standardized
+isolation_source	nasopharyngeal carcinoma	Nasopharyngeal carcinoma	12	Changed	Initial capitalization standardized.
+isolation_source	fresh feces collected from rock from a sea lion colony	Feces	10	Changed	Grouped by explicit fecal material. age. See original column for context and disease qualifiers.
+isolation_source	oral metagenome	Oral metagenome	9	Changed	Initial capitalization standardized.
+isolation_source	Human nasopharynx	Nasopharynx	8	Changed	Duplicate host wording removed from source, Host retained in host_clean.
+isolation_source	oral tumor	Oral tumor	7	Changed	Initial capitalization standardized.
+isolation_source	saliva	Saliva	7	Changed	Initial capitalization standardized.
+isolation_source	Plaque	Dental plaque	6	Changed	All sites in this batch are teeth, Sample type is dental plaque.
+isolation_source	Cervico-facial lesion	Cervicofacial lesion	5	Changed	Synonyms or spelling standardized
+isolation_source	Cervico-facial	Cervicofacial region	4	Changed	Synonyms or spelling standardized
+isolation_source	human feces metagenome	Fecal metagenome	4	Changed	Duplicate host wording removed from source, Host retained in host_clean.
+isolation_source	Amphibia gut metagenome	Gut metagenome	3	Changed	Duplicate host wording removed from source, Host retained in host_clean.
+isolation_source	infant stool	Feces	3	Changed	Grouped by explicit fecal material. age. See original column for context and disease qualifiers.
+isolation_source	metagenome	Metagenome	3	Changed	Initial capitalization standardized.
+isolation_source	pig gut metagenome	Gut metagenome	3	Changed	Duplicate host wording removed from source, Host retained in host_clean.
+isolation_source	stool	Feces	3	Changed	Synonyms or spelling standardized
+isolation_source	Bovine liver abscess	Liver abscess	2	Changed	Duplicate host wording removed from source, Host retained in host_clean.
+isolation_source	Chicken gut	Gut	2	Changed	Duplicate host wording removed from source, Host retained in host_clean.
+isolation_source	Colorectal tumor tissue	Colorectal tumor	2	Changed	Grouped by tumor origin. Original tissue and resection descriptions retained. No histology inferred.
+isolation_source	Peri-renal abscess	Perirenal abscess	2	Changed	Synonyms or spelling standardized
+isolation_source	colorectal cancer	Colorectal cancer	2	Changed	Initial capitalization standardized.
+isolation_source	human oral metagenome	Oral metagenome	2	Changed	Duplicate host wording removed from source, Host retained in host_clean.
+isolation_source	infant feces	Feces	2	Changed	Grouped by explicit fecal material. age. See original column for context and disease qualifiers.
+isolation_source	resected colorectal tumor	Colorectal tumor	2	Changed	Grouped by tumor origin. Original tissue and resection descriptions retained. No histology inferred.
+isolation_source	Anal Gland secretions	Anal gland secretions	1	Changed	Synonyms or spelling standardized
+isolation_source	Apical periodontitis lesions	Apical periodontitis lesion	1	Changed	Synonyms or spelling standardized
+isolation_source	Cecum and rectal contents from Capybaras	Cecal and rectal contents	1	Changed	Synonyms or spelling standardized
+isolation_source	Colon biopsy tissue	Colon biopsy	1	Changed	Synonyms or spelling standardized
+isolation_source	Dog mouth	Oral cavity	1	Changed	Duplicate host wording removed from source, Host retained in host_clean.
+isolation_source	Human feces	Feces	1	Changed	Duplicate host wording removed from source, Host retained in host_clean.
+isolation_source	Human gut stool	Feces	1	Changed	Duplicate host wording removed from source, Host retained in host_clean.
+isolation_source	Mouth	Oral cavity	1	Changed	Synonyms or spelling standardized
+isolation_source	NPC tumor tissue	Nasopharyngeal carcinoma tissue	1	Changed	Synonyms or spelling standardized
+isolation_source	Piglet feces	Feces	1	Changed	Grouped by explicit fecal material. age. See original column for context and disease qualifiers.
+isolation_source	Sinusitis in upper jaw	Upper jaw with sinusitis	1	Changed	Site and lesion standardized. Original tissue description retained.
+isolation_source	Subgingival dental plaque, Periodontitis	Subgingival plaque	1	Changed	Subgingival location retained. See original column for diagnosis.
+isolation_source	The genomes here correspond to 24 metagenome-assembled genomes of the 30 bacteria identified that grow together with Monocercomonoides exilis in TYSGM-9 medium.	Co-culture with Monocercomonoides exilis	1	Changed	Full sentence shortened to source description. Original description retained.
+isolation_source	Tongue; jaw	Tongue and jaw	1	Changed	Both anatomical sites retained.
+isolation_source	Upper jaw tissue with sinusitis	Upper jaw with sinusitis	1	Changed	Site and lesion standardized. Original tissue description retained.
+isolation_source	Vaginal	Vagina	1	Changed	Synonyms or spelling standardized
+isolation_source	Wound gastric	Gastric wound	1	Changed	Synonyms or spelling standardized
+isolation_source	Wound r breast	Right breast wound	1	Changed	Synonyms or spelling standardized
+isolation_source	abcess	Abscess	1	Changed	Synonyms or spelling standardized
+isolation_source	blood	Blood	1	Changed	Initial capitalization standardized.
+isolation_source	brain abscess	Brain abscess	1	Changed	Initial capitalization standardized.
+isolation_source	chicken caecal content	Cecal contents	1	Changed	Duplicate host wording removed from source, Host retained in host_clean.
+isolation_source	colon biopsy	Colon biopsy	1	Changed	Synonyms or spelling standardized
+isolation_source	derived from human gut metagenome	Gut metagenome	1	Changed	Duplicate host wording removed from source, Host retained in host_clean.
+isolation_source	fecal material	Feces	1	Changed	Synonyms or spelling standardized
+isolation_source	fecal sample	Feces	1	Changed	Synonyms or spelling standardized
+isolation_source	feces of wild boar	Feces	1	Changed	Duplicate host wording removed from source, Host retained in host_clean.
+isolation_source	foot rot	Foot rot	1	Changed	Capitalization standardized. Explicit lesion records retained separately.
+isolation_source	gut metagenome	Gut metagenome	1	Changed	Initial capitalization standardized.
+isolation_source	human feces	Feces	1	Changed	Duplicate host wording removed from source, Host retained in host_clean.
+isolation_source	human gut; stool	Feces	1	Changed	Duplicate host wording removed from source, Host retained in host_clean.
+isolation_source	intestines	Intestine	1	Changed	Synonyms or spelling standardized
+isolation_source	intraperitoneal exudate	Intraperitoneal exudate	1	Changed	Initial capitalization standardized.
+isolation_source	lung	Lung	1	Changed	Initial capitalization standardized.
+isolation_source	maternal stool	Feces	1	Changed	Grouped by explicit fecal material. age. See original column for context and disease qualifiers.
+isolation_source	mouse gut metagenome	Gut metagenome	1	Changed	Duplicate host wording removed from source, Host retained in host_clean.
+isolation_source	mucosal tissue from Crohns disease patient	Mucosal tissue from a patient with Crohn's disease	1	Changed	Synonyms or spelling standardized
+isolation_source	oral	Oral cavity	1	Changed	Synonyms or spelling standardized
+isolation_source	pus	Pus	1	Changed	Initial capitalization standardized.
+isolation_source	soil	Soil	1	Changed	Initial capitalization standardized.
+isolation_source	soil adjacent to human cadaver hip	Soil adjacent to human cadaver hip	1	Changed	Initial capitalization standardized.
+isolation_source	stool; NASH/Fibrosis stage >=2; MASH1	Feces	1	Changed	Grouped by explicit fecal material. age. See original column for context and disease qualifiers.
+isolation_source	uterus of dairy cows with metritis	Uterus	1	Changed	Standardized by site, Host and disease recorded separately.
+isolation_source	Oral cavity	Oral cavity	86	Kept	Original value retained.
+isolation_source	Colorectal tumor	Colorectal tumor	70	Kept	Original value retained.
+isolation_source	Subgingival plaque	Subgingival plaque	41	Kept	Original value retained.
+isolation_source	Feces	Feces	39	Kept	Original value retained.
+isolation_source	Throat	Throat	36	Kept	Original value retained.
+isolation_source	Semen	Semen	25	Kept	Original value retained.
+isolation_source	Gut	Gut	20	Kept	Original value retained.
+isolation_source	Digital dermatitis lesion	Digital dermatitis lesion	19	Kept	Original value retained.
+isolation_source	Liver abscess	Liver abscess	19	Kept	Original value retained.
+isolation_source	Buccal mucosa	Buccal mucosa	16	Kept	Original value retained.
+isolation_source	Combined saliva and buccal swab	Combined saliva and buccal swab	14	Kept	Original value retained.
+isolation_source	Unknown	Unknown	14	Kept	Reason for missing value retained.
+isolation_source	Blood	Blood	12	Kept	Original value retained.
+isolation_source	Intestinal biopsy	Intestinal biopsy	11	Kept	Original value retained.
+isolation_source	Lung	Lung	10	Kept	Original value retained.
+isolation_source	Floor of mouth	Floor of mouth	9	Kept	Original value retained.
+isolation_source	Colon biopsy	Colon biopsy	8	Kept	Original value retained.
+isolation_source	Maternal rumen fluid	Maternal rumen fluid	8	Kept	Original value retained.
+isolation_source	Calf diphtheria lesion	Calf diphtheria lesion	7	Kept	Original value retained.
+isolation_source	Healthy liver tissue	Healthy liver tissue	6	Kept	Original value retained.
+isolation_source	Pleural effusion	Pleural effusion	6	Kept	Original value retained.
+isolation_source	Mediastinal lymph node	Mediastinal lymph node	5	Kept	Original value retained.
+isolation_source	Soft palate	Soft palate	5	Kept	Original value retained.
+isolation_source	Throat swab	Throat swab	5	Kept	Original value retained.
+isolation_source	Ventral tongue	Ventral tongue	5	Kept	Original value retained.
+isolation_source	Ascitic fluid	Ascitic fluid	4	Kept	Original value retained.
+isolation_source	Dental plaque	Dental plaque	4	Kept	Original value retained.
+isolation_source	Tongue	Tongue	4	Kept	Original value retained.
+isolation_source	Tonsillar abscess drainage	Tonsillar abscess drainage	4	Kept	Original value retained.
+isolation_source	Cervical abscess drainage	Cervical abscess drainage	3	Kept	Original value retained.
+isolation_source	Urine	Urine	3	Kept	Original value retained.
+isolation_source	Commissure	Commissure	2	Kept	Original value retained.
+isolation_source	Duodenal aspirate	Duodenal aspirate	2	Kept	Original value retained.
+isolation_source	Gastrointestinal biopsy	Gastrointestinal biopsy	2	Kept	Original value retained.
+isolation_source	Inflamed gingiva	Inflamed gingiva	2	Kept	Original value retained.
+isolation_source	Liver	Liver	2	Kept	Original value retained.
+isolation_source	Liver metastasis	Liver metastasis	2	Kept	Original value retained.
+isolation_source	Molar tooth surface	Molar tooth surface	2	Kept	Original value retained.
+isolation_source	Post alveolus	Post alveolus	2	Kept	Original value retained.
+isolation_source	Pus (neck)	Pus (neck)	2	Kept	Original value retained.
+isolation_source	Pus (oral cavity)	Pus (oral cavity)	2	Kept	Original value retained.
+isolation_source	Tropical skin ulcer	Tropical skin ulcer	2	Kept	Original value retained.
+isolation_source	Uterine swab	Uterine swab	2	Kept	Original value retained.
+isolation_source	Abdominal abscess drainage	Abdominal abscess drainage	1	Kept	Original value retained.
+isolation_source	Abdominal fluid	Abdominal fluid	1	Kept	Original value retained.
+isolation_source	Adjacent normal colon	Adjacent normal colon	1	Kept	Original value retained.
+isolation_source	Alveolus	Alveolus	1	Kept	Original value retained.
+isolation_source	Antral gastric brushing	Antral gastric brushing	1	Kept	Original value retained.
+isolation_source	Biopsy tissue	Biopsy tissue	1	Kept	Original value retained.
+isolation_source	Blood central line	Blood central line	1	Kept	Original value retained.
+isolation_source	Bronchus	Bronchus	1	Kept	Original value retained.
+isolation_source	Buccal gingiva	Buccal gingiva	1	Kept	Original value retained.
+isolation_source	Buccal sulcus	Buccal sulcus	1	Kept	Original value retained.
+isolation_source	Catheter	Catheter	1	Kept	Original value retained.
+isolation_source	Cecal biopsy	Cecal biopsy	1	Kept	Original value retained.
+isolation_source	Cecum	Cecum	1	Kept	Original value retained.
+isolation_source	Cerebrospinal fluid	Cerebrospinal fluid	1	Kept	Original value retained.
+isolation_source	Coastal wetlands	Coastal wetlands	1	Kept	Original value retained.
+isolation_source	Colon	Colon	1	Kept	Original value retained.
+isolation_source	Colon adenocarcinoma tissue	Colon adenocarcinoma tissue	1	Kept	Original value retained.
+isolation_source	Colorectal adenocarcinoma	Colorectal adenocarcinoma	1	Kept	Original value retained.
+isolation_source	Duodenal sample	Duodenal sample	1	Kept	Original value retained.
+isolation_source	Foot rot	Foot rot	1	Kept	Original value retained.
+isolation_source	Foot rot lesion	Foot rot lesion	1	Kept	Original value retained.
+isolation_source	Gingiva	Gingiva	1	Kept	Original value retained.
+isolation_source	Intra-abdominal abscess	Intra-abdominal abscess	1	Kept	Original value retained.
+isolation_source	Intraperitoneal exudate	Intraperitoneal exudate	1	Kept	Original value retained.
+isolation_source	Jaw	Jaw	1	Kept	Original value retained.
+isolation_source	Jaw abscess	Jaw abscess	1	Kept	Original value retained.
+isolation_source	Large intestine	Large intestine	1	Kept	Original value retained.
+isolation_source	Metastatic colorectal adenocarcinoma	Metastatic colorectal adenocarcinoma	1	Kept	Original value retained.
+isolation_source	Middle ear granuloma	Middle ear granuloma	1	Kept	Original value retained.
+isolation_source	Mucosal sample	Mucosal sample	1	Kept	Original value retained.
+isolation_source	Periodontal pocket	Periodontal pocket	1	Kept	Original value retained.
+isolation_source	Peritonsillar abscess drainage	Peritonsillar abscess drainage	1	Kept	Original value retained.
+isolation_source	Pleural fluid	Pleural fluid	1	Kept	Original value retained.
+isolation_source	Purulent dog-bite wound	Purulent dog-bite wound	1	Kept	Original value retained.
+isolation_source	Pus	Pus	1	Kept	Original value retained.
+isolation_source	Rectal biopsy	Rectal biopsy	1	Kept	Original value retained.
+isolation_source	Sediment	Sediment	1	Kept	Original value retained.
+isolation_source	Sewage	Sewage	1	Kept	Original value retained.
+isolation_source	Sheep hoof	Sheep hoof	1	Kept	Original value retained.
+isolation_source	Sinus tissue	Sinus tissue	1	Kept	Original value retained.
+isolation_source	Skin ulcer	Skin ulcer	1	Kept	Original value retained.
+isolation_source	Stomach biopsy	Stomach biopsy	1	Kept	Original value retained.
+isolation_source	Surgical sample from cerebral abscess	Surgical sample from cerebral abscess	1	Kept	Original value retained.
+isolation_source	Surgical sample from cervical abscess	Surgical sample from cervical abscess	1	Kept	Original value retained.
+isolation_source	Surgical sample from peritoneal abscess	Surgical sample from peritoneal abscess	1	Kept	Original value retained.
+isolation_source	Terminal ileum	Terminal ileum	1	Kept	Original value retained.
+isolation_source	Terminal ileum biopsy	Terminal ileum biopsy	1	Kept	Original value retained.
+isolation_source	Tonsil	Tonsil	1	Kept	Original value retained.
+isolation_source	Tonsillar granule	Tonsillar granule	1	Kept	Original value retained.
+isolation_source	Upper jaw	Upper jaw	1	Kept	Original value retained.
+isolation_source	Urogenital tract	Urogenital tract	1	Kept	Original value retained.
+isolation_source	Vagina	Vagina	1	Kept	Original value retained.
+isolation_source	Vaginal swab	Vaginal swab	1	Kept	Original value retained.
+isolation_source	Wound swab	Wound swab	1	Kept	Original value retained.
+body_site	GIT	Gastrointestinal tract	160	Changed	Abbreviation expanded. Whole GI tract distinguished from gut and specific regions.
+body_site	Lateral border tongue	Lateral border of tongue	12	Changed	Synonyms or spelling standardized
+body_site	Cervico-facial	Cervicofacial region	9	Changed	Synonyms or spelling standardized
+body_site	Tooth	Teeth	2	Changed	Synonyms or spelling standardized
+body_site	Apical periodontitis lesions	Apical periodontitis lesion	1	Changed	Synonyms or spelling standardized
+body_site	Tongue; jaw	Tongue and jaw	1	Changed	Both anatomical sites retained.
+body_site	Oral cavity	Oral cavity	151	Kept	Original value retained.
+body_site	Colorectal	Colorectal	86	Kept	Original value retained.
+body_site	Subgingival	Subgingival	42	Kept	Original value retained.
+body_site	Throat	Throat	41	Kept	Original value retained.
+body_site	Unknown	Unknown	32	Kept	Reason for missing value retained.
+body_site	Liver	Liver	31	Kept	Original value retained.
+body_site	Male reproductive tract	Male reproductive tract	25	Kept	Original value retained.
+body_site	Nasopharynx	Nasopharynx	21	Kept	Original value retained.
+body_site	Intestine	Intestine	20	Kept	Original value retained.
+body_site	Foot skin	Foot skin	19	Kept	Original value retained.
+body_site	Buccal mucosa	Buccal mucosa	16	Kept	Original value retained.
+body_site	Blood	Blood	14	Kept	Original value retained.
+body_site	Colon	Colon	14	Kept	Original value retained.
+body_site	Lung	Lung	12	Kept	Original value retained.
+body_site	Abdomen	Abdomen	10	Kept	Original value retained.
+body_site	Teeth	Teeth	10	Kept	Original value retained.
+body_site	Floor of mouth	Floor of mouth	9	Kept	Original value retained.
+body_site	Rumen	Rumen	8	Kept	Original value retained.
+body_site	Pleural cavity	Pleural cavity	7	Kept	Original value retained.
+body_site	Tonsil	Tonsil	7	Kept	Original value retained.
+body_site	Cecum	Cecum	6	Kept	Original value retained.
+body_site	Neck	Neck	6	Kept	Original value retained.
+body_site	Mediastinal lymph node	Mediastinal lymph node	5	Kept	Original value retained.
+body_site	Skin	Skin	5	Kept	Original value retained.
+body_site	Soft palate	Soft palate	5	Kept	Original value retained.
+body_site	Ventral tongue	Ventral tongue	5	Kept	Original value retained.
+body_site	Foot	Foot	4	Kept	Original value retained.
+body_site	Gingiva	Gingiva	4	Kept	Original value retained.
+body_site	Jaw	Jaw	4	Kept	Original value retained.
+body_site	Tongue	Tongue	4	Kept	Original value retained.
+body_site	Duodenum	Duodenum	3	Kept	Original value retained.
+body_site	Stomach	Stomach	3	Kept	Original value retained.
+body_site	Urinary tract	Urinary tract	3	Kept	Original value retained.
+body_site	Uterus	Uterus	3	Kept	Original value retained.
+body_site	Vagina	Vagina	3	Kept	Original value retained.
+body_site	Brain	Brain	2	Kept	Original value retained.
+body_site	Perirenal region	Perirenal region	2	Kept	Original value retained.
+body_site	Terminal ileum	Terminal ileum	2	Kept	Original value retained.
+body_site	Anal gland	Anal gland	1	Kept	Original value retained.
+body_site	Breast	Breast	1	Kept	Original value retained.
+body_site	Bronchus	Bronchus	1	Kept	Original value retained.
+body_site	Buccal sulcus	Buccal sulcus	1	Kept	Original value retained.
+body_site	Central nervous system	Central nervous system	1	Kept	Original value retained.
+body_site	Chest wall	Chest wall	1	Kept	Original value retained.
+body_site	Large intestine	Large intestine	1	Kept	Original value retained.
+body_site	Middle ear	Middle ear	1	Kept	Original value retained.
+body_site	Periodontal pocket	Periodontal pocket	1	Kept	Original value retained.
+body_site	Rectum	Rectum	1	Kept	Original value retained.
+body_site	Sinus	Sinus	1	Kept	Original value retained.
+body_site	Upper jaw	Upper jaw	1	Kept	Original value retained.
+body_site	Urogenital tract	Urogenital tract	1	Kept	Original value retained.
+sample_type	metagenomic assembly	Metagenomic assembly	66	Changed	Original entry describes assembly type, Physical specimen cannot be inferred.
+sample_type	cell culture	Cell culture	30	Changed	Synonyms or spelling standardized
+sample_type	whole organism	Whole organism	25	Changed	Synonyms or spelling standardized
+sample_type	Tissue sample	Tissue	19	Changed	Synonyms or spelling standardized
+sample_type	combined saliva and buccal swab samples	Combined saliva and buccal swab	13	Changed	Synonyms or spelling standardized
+sample_type	Pleural effusion	Pleural fluid	6	Changed	Grouped as pleural fluid. See original column for effusion wording.
+sample_type	pure culture	Pure culture	5	Changed	Synonyms or spelling standardized
+sample_type	fecal sample	Feces	3	Changed	Synonyms or spelling standardized
+sample_type	Ascitc fluid	Ascitic fluid	2	Changed	Synonyms or spelling standardized
+sample_type	Pus (neck)	Pus	2	Changed	Grouped by specimen material, For sampling site see body_site.
+sample_type	Pus (oral cavity)	Pus	2	Changed	Grouped by specimen material, For sampling site see body_site.
+sample_type	intraperitoneal exudate	Intraperitoneal exudate	2	Changed	Initial capitalization standardized.
+sample_type	mixed culture	Mixed culture	2	Changed	Initial capitalization standardized.
+sample_type	Genomic DNA from Fusobacterium sp. IOR10	Genomic DNA	1	Changed	Standardized by material, Strain listed separately.
+sample_type	Pure	Pure culture	1	Changed	Synonyms or spelling standardized
+sample_type	Whole organisms	Whole organism	1	Changed	Synonyms or spelling standardized
+sample_type	a cervicofacial lesion	Cervicofacial lesion	1	Changed	Originally recorded as a lesion. No specific specimen inferred.
+sample_type	bacterial colony	Bacterial colony	1	Changed	Initial capitalization standardized.
+sample_type	combined saliva and buccal swab sample	Combined saliva and buccal swab	1	Changed	Synonyms or spelling standardized
+sample_type	fecal	Feces	1	Changed	Synonyms or spelling standardized
+sample_type	odontogenic abscesses	Odontogenic abscess	1	Changed	Originally recorded as a lesion. No specific specimen inferred.
+sample_type	pure cell culture	Pure culture	1	Changed	Synonyms or spelling standardized
+sample_type	subgingival plaque	Subgingival plaque	1	Changed	Initial capitalization standardized.
+sample_type	the gastrointestinal tract	Gastrointestinal tract	1	Changed	Original record gives a site. No specific specimen inferred.
+sample_type	Unknown	Unknown	412	Kept	Reason for missing value retained.
+sample_type	Feces	Feces	50	Kept	Original value retained.
+sample_type	Dental plaque	Dental plaque	49	Kept	Original value retained.
+sample_type	Throat swab	Throat swab	31	Kept	Original value retained.
+sample_type	Biopsy	Biopsy	28	Kept	Original value retained.
+sample_type	Semen	Semen	25	Kept	Original value retained.
+sample_type	Tissue	Tissue	15	Kept	Original value retained.
+sample_type	Blood	Blood	14	Kept	Original value retained.
+sample_type	Rumen fluid	Rumen fluid	8	Kept	Original value retained.
+sample_type	Saliva	Saliva	4	Kept	Original value retained.
+sample_type	Urine	Urine	3	Kept	Original value retained.
+sample_type	Ascitic fluid	Ascitic fluid	2	Kept	Original value retained.
+sample_type	Cell culture	Cell culture	2	Kept	Original value retained.
+sample_type	Duodenal aspirate	Duodenal aspirate	2	Kept	Original value retained.
+sample_type	Pus	Pus	2	Kept	Original value retained.
+sample_type	Cerebrospinal fluid	Cerebrospinal fluid	1	Kept	Original value retained.
+sample_type	Gastric brushing	Gastric brushing	1	Kept	Original value retained.
+sample_type	Microbe	Microbe	1	Kept	Original value retained.
+sample_type	Oral swab	Oral swab	1	Kept	Original value retained.
+sample_type	Pleural fluid	Pleural fluid	1	Kept	Original value retained.
+sample_type	Vaginal swab	Vaginal swab	1	Kept	Original value retained.
+sample_type	Whole organism	Whole organism	1	Kept	Original value retained.
+host_disease	CRC	Colorectal cancer	100	Changed	Standardized colorectal cancer name, Do not classify generic cancer as colorectal cancer.
+host_disease	gingivitis	Gingivitis	12	Changed	Initial capitalization standardized.
+host_disease	periodontitis	Periodontitis	10	Changed	Initial capitalization standardized.
+host_disease	Oral leukoplakia (Mild Dysplasia)	Oral leukoplakia (mild dysplasia)	8	Changed	Synonyms or spelling standardized
+host_disease	carcinoma in situ	Carcinoma in situ	7	Changed	Initial capitalization standardized.
+host_disease	Oral leukoplakia (Moderate dysplasia)	Oral leukoplakia (moderate dysplasia)	5	Changed	Synonyms or spelling standardized
+host_disease	OSCC	Oral squamous cell carcinoma	2	Changed	Oral squamous cell carcinoma abbreviation expanded.
+host_disease	cancer	Cancer	2	Changed	Type unspecified. No diagnosis inferred from site.
+host_disease	periimplantitis	Peri-implantitis	2	Changed	Synonyms or spelling standardized
+host_disease	NASH/Fibrosis stage >=2	NASH / fibrosis stage ≥2	1	Changed	Retain NASH and fibrosis stage qualifier.
+host_disease	abscess	Abscess	1	Changed	Initial capitalization standardized.
+host_disease	bacterial sepsis, septic portal vein thrombosis	Bacterial sepsis and septic portal vein thrombosis	1	Changed	Both concurrent diagnoses retained.
+host_disease	brain abscess	Brain abscess	1	Changed	Initial capitalization standardized.
+host_disease	periodontal disease	Periodontal disease	1	Changed	Initial capitalization standardized.
+host_disease	Unknown	Unknown	538	Kept	Reason for missing value retained.
+host_disease	Pharyngotonsillitis	Pharyngotonsillitis	26	Kept	Original value retained.
+host_disease	Digital dermatitis	Digital dermatitis	19	Kept	Original value retained.
+host_disease	Liver abscess	Liver abscess	19	Kept	Original value retained.
+host_disease	Localized infection	Localized infection	15	Kept	Original value retained.
+host_disease	Lemierre's syndrome	Lemierre's syndrome	13	Kept	Original value retained.
+host_disease	Nasopharyngeal carcinoma	Nasopharyngeal carcinoma	13	Kept	Original value retained.
+host_disease	Tonsillitis	Tonsillitis	10	Kept	Original value retained.
+host_disease	Bacteremia	Bacteremia	8	Kept	Original value retained.
+host_disease	Crohn's disease	Crohn's disease	8	Kept	Original value retained.
+host_disease	Calf diphtheria	Calf diphtheria	7	Kept	Original value retained.
+host_disease	Periodontitis	Periodontitis	3	Kept	Original value retained.
+host_disease	Ulcerative colitis	Ulcerative colitis	2	Kept	Original value retained.
+host_disease	Colorectal cancer	Colorectal cancer	1	Kept	Original value retained.
+host_disease	Foot rot	Foot rot	1	Kept	Original value retained.
+host_disease	Hepatic infection	Hepatic infection	1	Kept	Original value retained.
+host_disease	History of H. pylori infection	History of H. pylori infection	1	Kept	History retained, Does not indicate current infection.
+host_disease	Metritis	Metritis	1	Kept	Original value retained.
+host_disease	Perirenal abscess	Perirenal abscess	1	Kept	Original value retained.
+host_disease	Postoperative abscess	Postoperative abscess	1	Kept	Original value retained.
+host_disease	Tropical skin ulcer	Tropical skin ulcer	1	Kept	Original value retained.
