@@ -63,6 +63,12 @@ def main() -> None:
         with manifest.open(newline="") as handle:
             for r in csv.DictReader(handle, delimiter="\t"):
                 species[r["refseq_accession"]] = r.get("species_ncbi", "")
+    assembly_qc: dict[str, dict[str, str]] = {}
+    qc_path = ROOT / "metadata/genome/assembly_qc.tsv"
+    if qc_path.exists():
+        with qc_path.open(newline="") as handle:
+            for r in csv.DictReader(handle, delimiter="\t"):
+                assembly_qc[r["refseq_accession"]] = r
 
     # A locus is a connected component of overlapping intervals on one
     # assembly, contig and strand.  This merges models that describe the same
@@ -184,12 +190,13 @@ def main() -> None:
     for assembly in sorted(assembly_groups):
         group = assembly_groups[assembly]
         assembly_rows.append([
-            assembly, species.get(assembly, ""), len(group), len(assembly_loci[assembly]),
-            len({r["accession"] for r in group}), sum(r["trunc"] == "no" for r in group),
-            sum(r["trunc"] != "no" for r in group), sum(r["olp"] != "*" for r in group),
+            assembly, species.get(assembly, ""), assembly_qc.get(assembly, {}).get("assembly_level", ""),
+            len(group), len(assembly_loci[assembly]), len({r["accession"] for r in group}),
+            sum(r["trunc"] == "no" for r in group), sum(r["trunc"] != "no" for r in group),
+            sum(r["olp"] != "*" for r in group),
         ])
     write_tsv(out_dir / "rfam_assembly_summary.tsv",
-              ["assembly", "species_ncbi", "accepted_hit_count", "nonredundant_locus_count", "family_count",
+              ["assembly", "species_ncbi", "assembly_level", "accepted_hit_count", "nonredundant_locus_count", "family_count",
                "full_hit_count", "truncated_hit_count", "overlapping_hit_count"], assembly_rows)
 
     family_groups: dict[str, list[dict[str, str]]] = defaultdict(list)
