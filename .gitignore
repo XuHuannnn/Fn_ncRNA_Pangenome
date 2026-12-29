@@ -4,3 +4,6 @@ results/rfam/logs/
 results/rfam/qc/*.id
 results/rfam/qc/*.lock
 *.pid
+
+__pycache__/
+*.pyc
